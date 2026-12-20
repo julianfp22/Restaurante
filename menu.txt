@@ -1,2 +1,2 @@
-Hamburguesa: $18.000
+Hamburguesa: $17.000
 Jugo: $5.000

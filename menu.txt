@@ -1,0 +1,2 @@
+Hamburguesa: $15.000
+Jugo: $5.000
